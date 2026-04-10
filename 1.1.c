@@ -2,20 +2,20 @@
 #include<stdio.h>
 int main()
 {
-    int a,b,c;
+    float a,b,c;
 
      do
     {
         printf("Ingrese el numero 1: ");
-        scanf("%d",&a);
+        scanf("%f",&a);
     }while(a<0 || a>20);
     do
     {
         printf("Ingrese el numero 2: ");
-        scanf("%d",&b);
+        scanf("%f",&b);
     }while(b<0 || b>20);
 c=(a+b)/2;
-printf("el promedio es: %.2d\n",c);
+printf("el promedio es: %.2f\n",c);
 if (c >= 0 && c < 11)
 {
     printf("perdido\n");
